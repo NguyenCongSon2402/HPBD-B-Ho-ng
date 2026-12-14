@@ -85,7 +85,7 @@ h1,h2{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;line-height:1.1
 </style>
 <section class="cakeWrap">
   <h2>🎂 Thổi nến đi nào!</h2>
-  <p style="color:var(--muted);margin:0">Ước điều gì cũng được. Trừ ước con rể tăng lương, cái đó cả nhà ước rồi.</p>
+  <p style="color:var(--muted);margin:0">Bố hãy ước một điều rồi thổi nến nhé.</p>
   <div class="cake" aria-hidden="true">
     <div class="candles" id="candles"></div>
     <div class="layer l2"></div>
@@ -128,9 +128,9 @@ h1,h2{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;line-height:1.1
 .bubble{background:var(--card);border:3px solid var(--ink);border-radius:20px;padding:18px 20px;min-height:90px;display:flex;align-items:center;justify-content:center;font-size:1.08rem;font-weight:600;margin-bottom:14px;box-shadow:6px 6px 0 var(--accent2)}
 </style>
 <section class="joke">
-  <h2>🎤 Máy tạo lời chúc siêu lầy</h2>
-  <div class="bubble" id="jk">Bấm nút để nhận một lời chúc không thể từ chối.</div>
-  <div class="jbtn" id="jbtn"><button class="btn pulse" id="nextJoke">Chúc tiếp đi con</button><span class="point" id="point" aria-hidden="true"><i>👆</i><small>Bố bấm vào đây nhé!</small></span></div>
+  <h2>💌 Lời chúc dành cho Bố</h2>
+  <div class="bubble" id="jk">Bấm nút để xem lời chúc.</div>
+  <div class="jbtn" id="jbtn"><button class="btn pulse" id="nextJoke">Lời chúc tiếp theo</button><span class="point" id="point" aria-hidden="true"><i>👆</i><small>Bố bấm vào đây nhé!</small></span></div>
 </section>
 
 <style>
@@ -141,10 +141,9 @@ h1,h2{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;line-height:1.1
 </style>
 <section class="final">
   <div class="letter">
-    <p style="margin-top:0">Đùa chút cho vui thôi. Chúc <b id="nm2">Bố Hoàng</b> sinh nhật vui vẻ, khỏe mạnh, ăn ngon ngủ tốt.</p>
-    <p style="margin-bottom:0">Cảm ơn bố mẹ đã luôn quan tâm đến vợ chồng con. Tối nay con xin phép mời bố một ly, nhớ cho con rể ngồi gần bố nhé.</p>
+    <p style="margin-top:0">Nhân ngày sinh nhật, con xin chúc <b id="nm2">Bố Hoàng</b> thật nhiều sức khỏe, bình an và niềm vui trong cuộc sống.</p>
+    <p style="margin-bottom:0">Cảm ơn bố mẹ đã luôn quan tâm và giúp đỡ vợ chồng con. Con luôn biết ơn và kính trọng bố.</p>
   </div>
-  <p class="sign">Tái bút: món quà đang trên đường tới, hoặc ít nhất là trong ví của con rể.</p>
 </section>
 
 <script>
@@ -155,10 +154,10 @@ h1,h2{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;line-height:1.1
   var candles=$("#candles"),N=5;
   for(var i=0;i<N;i++){var c=document.createElement("div");c.className="candle";c.innerHTML='<div class="flame"></div>';candles.appendChild(c)}
   var wishes=[
-    "Nến tắt rồi. Bố ước gì? Chắc là ước con rể rửa bát không cần nhắc.",
-    "Tắt hết nến! Bố vừa tiết kiệm được tiền điện cho cả tháng.",
-    "Bố thổi mạnh quá, hàng xóm tưởng bão vào.",
-    "Điều ước của bố đã được ghi nhận. Mẹ sẽ duyệt sau, con rể chỉ có quyền xem."
+    "Chúc bố mọi điều ước đều thành hiện thực.",
+    "Chúc bố tuổi mới luôn khỏe mạnh và bình an.",
+    "Chúc bố một ngày sinh nhật thật vui.",
+    "Chúc bố một năm mới thuận lợi và nhiều niềm vui."
   ];
   function blow(){
     var cs=document.querySelectorAll(".candle");
@@ -176,16 +175,16 @@ h1,h2{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;line-height:1.1
 
   /* lời chúc */
   var jokes=[
-    "Tuổi tác chỉ là con số. Nhưng con số này ngày càng khó nhét vừa chiếc bánh kem.",
-    "Cảm ơn bố đã giao con gái cho con. Con xin phép giữ luôn, không hoàn trả nhé.",
-    "Chúc bố mỗi ngày đều vui, để con rể có cớ nâng ly chúc mừng thật nhiều lần.",
-    "Chúc bố nhìn con rể bằng ánh mắt hiền hơn, con đã cố gắng lắm rồi.",
-    "Chúc bố ngày xưa đi bộ 10 cây số đi học, nay chỉ cần đi từ ghế sofa tới bàn ăn.",
-    "Chúc bố tuổi mới chơi gì cũng thắng. Riêng khoản nhường con rể thì bố cứ thoải mái.",
-    "Chúc bố luôn đúng, nhất là khi mẹ không có nhà.",
-    "Chúc bố tóc ngày càng ít nhưng tiếng cười ngày càng nhiều.",
-    "Chúc bố khỏe để còn đấu cờ với con rể. Con hứa sẽ thua có nghệ thuật.",
-    "Con rể xin cam kết: hôm nay con rửa bát, con nấu cơm, con gật đầu. Ngày mai xin lại như cũ."
+    "Chúc bố tuổi mới có thật nhiều sức khỏe để làm những điều bố thích.",
+    "Chúc bố luôn bình an, ăn ngon, ngủ tốt mỗi ngày.",
+    "Chúc bố mọi việc thuận lợi, tâm trạng luôn thoải mái.",
+    "Chúc gia đình mình luôn khỏe mạnh, hòa thuận và có thật nhiều niềm vui.",
+    "Chúc bố có nhiều niềm vui bên mẹ và các con.",
+    "Chúc bố giữ gìn sức khỏe, đi đâu làm gì cũng thuận lợi.",
+    "Chúc bố tuổi mới luôn vui, luôn khỏe, và mọi dự định đều thành công.",
+    "Chúc bố có thêm nhiều thời gian nghỉ ngơi và làm những việc bố yêu thích.",
+    "Chúc bố luôn tràn đầy năng lượng và tinh thần lạc quan.",
+    "Chúc bố tuổi mới đón nhận thật nhiều điều tốt đẹp."
   ];
   var last=-1;
   $("#nextJoke").addEventListener("click",function(){
